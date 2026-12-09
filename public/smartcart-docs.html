@@ -52,6 +52,7 @@
             <li><a href="#shipping">Free shipping bar</a></li>
             <li><a href="#urgency">Urgency &amp; low stock</a></li>
             <li><a href="#addons">Add-on suggestions</a></li>
+            <li><a href="#rules">Suggestion rules</a></li>
             <li><a href="#discounts">Discount codes</a></li>
             <li><a href="#badges">NEW badge &amp; checkout</a></li>
           </ul>
@@ -86,7 +87,7 @@
           <p>Both plans include a 7-day free trial and are billed through your Shopify invoice.</p>
           <ul>
             <li><strong>Starter — $19.99/month</strong>: the cart drawer, free shipping progress bar, add-on suggestions, revenue tracking for suggestions, discount codes, wishlist, urgency notice, low-stock alerts, NEW badges, payment icons, and the drawer's text, button colour and bar colour settings.</li>
-            <li><strong>Growth — $49.99/month</strong>: everything in Starter, plus the tiered rewards bar with up to 3 rewards (free shipping, a gift the shopper chooses, an automatic gift), made free at checkout by the SmartCart rewards discount.</li>
+            <li><strong>Growth — $49.99/month</strong>: everything in Starter, plus <a href="#rules">suggestion rules</a> to choose which products the cart suggests, and the tiered rewards bar with up to 3 rewards (free shipping, a gift the shopper chooses, an automatic gift), made free at checkout by the SmartCart rewards discount.</li>
           </ul>
           <p>To switch plans, open SmartCart in your Shopify admin and click <strong>Change plan</strong> under <strong>Your plan</strong>.</p>
 
@@ -140,6 +141,21 @@
             <li><strong>Number of products</strong> to show.</li>
             <li>When an add-on would unlock free shipping, it's listed first with its own subheading.</li>
           </ul>
+          <p>On Growth, you can choose exactly which products are suggested with <a href="#rules">Suggestion rules</a>.</p>
+
+          <h2 id="rules">Suggestion rules <small>(Growth)</small></h2>
+          <p>Suggestion rules decide which products the cart drawer suggests. Each rule says: <em>if the cart has this, suggest these products</em>. In SmartCart, open <strong>Suggestion rules</strong>:</p>
+          <ol>
+            <li>Switch on <strong>Use my rules</strong>.</li>
+            <li>Click <strong>Add rule</strong> and choose the <strong>IF</strong> part: the cart has one of these products, a product from these collections, a product with a tag, or any cart.</li>
+            <li>Choose the <strong>SHOW</strong> part: products you pick (up to 8), products from a collection, best sellers from a collection, or Shopify's automatic suggestions.</li>
+            <li>Under <strong>Fallback</strong>, choose what to suggest when no rule matches, or nothing.</li>
+            <li>Under <strong>Test a product</strong>, pick a product to see what the drawer will suggest and which rule each suggestion comes from, before you save.</li>
+            <li>Click <strong>Save</strong>. The drawer uses your rules within about a minute.</li>
+          </ol>
+          <p>Each rule shows a short summary, e.g. <em>If the cart has “Vitamin C”, suggest “Zinc” and “Vitamin D”</em>. Use <strong>Move up</strong>, <strong>Move down</strong>, <strong>Duplicate</strong> and <strong>Remove rule</strong> to organize them (up to 30 rules).</p>
+          <p><strong>Which suggestions come first:</strong> rules for the product the shopper added last, then rules for the other products in the cart, then <em>any cart</em> rules, then the fallback. When a product matches several rules, the higher rule comes first. Products already in the cart, sold-out products and products with the tag you set under <strong>Never suggest products with this tag</strong> are left out. <strong>Show products that unlock free shipping first</strong> moves those products to the top; turn it off to keep the order of your rules.</p>
+          <p>Add-on suggestions must be switched on in the theme editor (<strong>App embeds → SmartCart → Show add-on suggestions</strong>). The page warns you if they're off. On Starter, the drawer uses the add-ons collection and Shopify's suggestions; saved rules come back after you upgrade.</p>
 
           <h2 id="discounts">Discount codes</h2>
           <p>Shoppers apply and remove discount codes in the drawer. You can change the heading, placeholder, button text and the invalid code message (<code>[code]</code> is replaced with the code entered). Codes are created in your Shopify admin under <strong>Discounts</strong>.</p>
@@ -224,6 +240,14 @@
             <li>Check the order was paid and isn't a test order. Test orders, and all orders on development stores, aren't counted.</li>
             <li>Check the product was added with <strong>Add</strong> on a suggestion in the drawer, not from its product page.</li>
             <li>Only orders placed after you turned on revenue tracking are counted.</li>
+          </ol>
+
+          <h3>My suggestion rules don't show in the drawer</h3>
+          <ol>
+            <li>Check <strong>Use my rules</strong> is on and you clicked <strong>Save</strong>. Changes can take about a minute to reach the drawer.</li>
+            <li>Check add-on suggestions are switched on: <strong>Online Store → Themes → Customize → App embeds → SmartCart</strong>.</li>
+            <li>Check your store is on the Growth plan.</li>
+            <li>Use <strong>Test a product</strong> to see what should be suggested. Products already in the cart and sold-out products aren't shown.</li>
           </ol>
 
           <h3>Shown and Added stay at 0</h3>
