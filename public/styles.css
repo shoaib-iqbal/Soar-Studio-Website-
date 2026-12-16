@@ -924,6 +924,9 @@ a { color: inherit; text-decoration: none; }
   .cta-visual { order: -1; }
 }
 @media (max-width: 560px) {
+  /* Room for the header button next to the logo on phones. */
+  .brand-logo { height: 34px; width: auto; }
+  .site-header .btn-sm { padding: 10px 14px; font-size: 13px; white-space: nowrap; }
   .section { padding: 64px 0; }
   .trust-row { flex-direction: column; gap: 16px; }
   .tools-features { grid-template-columns: 1fr; }
@@ -1065,7 +1068,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 960px) {
   .sc-tiers { grid-template-columns: 1fr; gap: 40px; }
   .sc-stage { order: -1; }
-  .sc-row, .sc-row-rev { grid-template-columns: 1fr; gap: 40px; padding: 48px 0; }
+  .sc-row, .sc-row-rev { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 48px 0; }
   .sc-row-rev .sc-row-copy { order: 0; }
   .sc-float { right: -8px; width: 60%; }
   .sc-hero-visual { margin-top: 8px; }
